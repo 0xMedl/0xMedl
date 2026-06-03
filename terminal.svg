@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 560" width="780" height="560">
+  <defs>
+    <style>
+      text { font-family: 'Courier New', Courier, monospace; }
+    </style>
+  </defs>
+
+  <!-- Terminal background -->
+  <rect width="780" height="560" rx="10" ry="10" fill="#0d1117"/>
+  <rect width="780" height="560" rx="10" ry="10" fill="none" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Title bar -->
+  <rect width="780" height="40" rx="10" ry="10" fill="#21262d"/>
+  <rect y="20" width="780" height="20" fill="#21262d"/>
+  <rect y="39" width="780" height="2" fill="#30363d"/>
+
+  <!-- Traffic lights -->
+  <circle cx="20" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="40" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="60" cy="20" r="6" fill="#27c93f"/>
+
+  <!-- Tab title -->
+  <text x="390" y="25" text-anchor="middle" fill="#8b949e" font-size="12">0xMedl@kali — bash — 80×24</text>
+
+  <!-- LINE 1: whoami -->
+  <text x="24" y="75" fill="#3fb950" font-size="13">0xMedl</text>
+  <text x="74" y="75" fill="#8b949e" font-size="13">@</text>
+  <text x="84" y="75" fill="#d29922" font-size="13">kali</text>
+  <text x="110" y="75" fill="#8b949e" font-size="13">:</text>
+  <text x="117" y="75" fill="#58a6ff" font-size="13">~</text>
+  <text x="129" y="75" fill="#8b949e" font-size="13">$</text>
+  <text x="141" y="75" fill="#e6edf3" font-size="13">whoami</text>
+
+  <!-- whoami output -->
+  <text x="24" y="97" fill="#3fb950" font-size="13">  Mohamed — 0xMedl</text>
+  <text x="24" y="113" fill="#8b949e" font-size="12">  ─────────────────────────────────────────────</text>
+  <text x="24" y="131" fill="#8b949e" font-size="12">  role</text>
+  <text x="88" y="131" fill="#e6edf3" font-size="12">   Low-level Dev · Cyber Researcher · OSINT Expert</text>
+  <text x="24" y="148" fill="#8b949e" font-size="12">  alias</text>
+  <text x="88" y="148" fill="#58a6ff" font-size="12">  0xMedl · Bug Hunter · Bot Builder · Psychologist</text>
+  <text x="24" y="165" fill="#8b949e" font-size="12">  focus</text>
+  <text x="88" y="165" fill="#d29922" font-size="12">  Automate Everything • Break Things • Understand Minds</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="179" x2="756" y2="179" stroke="#21262d" stroke-width="1"/>
+
+  <!-- LINE 2: cat stack.json -->
+  <text x="24" y="198" fill="#3fb950" font-size="13">0xMedl</text>
+  <text x="74" y="198" fill="#8b949e" font-size="13">@</text>
+  <text x="84" y="198" fill="#d29922" font-size="13">kali</text>
+  <text x="110" y="198" fill="#8b949e" font-size="13">:</text>
+  <text x="117" y="198" fill="#58a6ff" font-size="13">~</text>
+  <text x="129" y="198" fill="#8b949e" font-size="13">$</text>
+  <text x="141" y="198" fill="#e6edf3" font-size="13">cat stack.json</text>
+
+  <!-- JSON output -->
+  <text x="24" y="218" fill="#8b949e" font-size="12">{</text>
+  <text x="42" y="235" fill="#f778ba" font-size="12">"languages"</text>
+  <text x="122" y="235" fill="#8b949e" font-size="12">: [</text>
+  <text x="144" y="235" fill="#3fb950" font-size="12">"C", "Python", "Java", "Bash"</text>
+  <text x="366" y="235" fill="#8b949e" font-size="12">],</text>
+  <text x="42" y="251" fill="#f778ba" font-size="12">"domains"</text>
+  <text x="114" y="251" fill="#8b949e" font-size="12">:  [</text>
+  <text x="136" y="251" fill="#3fb950" font-size="12">"Cybersecurity", "OSINT", "LLMs", "Minecraft Mods"</text>
+  <text x="512" y="251" fill="#8b949e" font-size="12">],</text>
+  <text x="42" y="267" fill="#f778ba" font-size="12">"tools"</text>
+  <text x="98" y="267" fill="#8b949e" font-size="12">:     [</text>
+  <text x="136" y="267" fill="#3fb950" font-size="12">"Linux", "Neovim", "Git", "Burp Suite"</text>
+  <text x="390" y="267" fill="#8b949e" font-size="12">],</text>
+  <text x="42" y="283" fill="#f778ba" font-size="12">"other"</text>
+  <text x="98" y="283" fill="#8b949e" font-size="12">:     [</text>
+  <text x="136" y="283" fill="#3fb950" font-size="12">"Bot Automation", "Psychology", "Bug Bounty"</text>
+  <text x="448" y="283" fill="#8b949e" font-size="12">]</text>
+  <text x="24" y="299" fill="#8b949e" font-size="12">}</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="313" x2="756" y2="313" stroke="#21262d" stroke-width="1"/>
+
+  <!-- LINE 3: ls -la skills/ -->
+  <text x="24" y="332" fill="#3fb950" font-size="13">0xMedl</text>
+  <text x="74" y="332" fill="#8b949e" font-size="13">@</text>
+  <text x="84" y="332" fill="#d29922" font-size="13">kali</text>
+  <text x="110" y="332" fill="#8b949e" font-size="13">:</text>
+  <text x="117" y="332" fill="#58a6ff" font-size="13">~</text>
+  <text x="129" y="332" fill="#8b949e" font-size="13">$</text>
+  <text x="141" y="332" fill="#e6edf3" font-size="13">ls -la skills/</text>
+
+  <text x="24" y="352" fill="#8b949e" font-size="12">drwxr-xr-x  </text>
+  <text x="116" y="352" fill="#58a6ff" font-size="12">cyber/</text>
+  <text x="164" y="352" fill="#8b949e" font-size="12">        → OSINT · Bug Bounty · Recon · Web Exploits</text>
+  <text x="24" y="368" fill="#8b949e" font-size="12">drwxr-xr-x  </text>
+  <text x="116" y="368" fill="#58a6ff" font-size="12">low-level/</text>
+  <text x="196" y="368" fill="#8b949e" font-size="12">    → C · Assembly · Hardware · Memory</text>
+  <text x="24" y="384" fill="#8b949e" font-size="12">drwxr-xr-x  </text>
+  <text x="116" y="384" fill="#58a6ff" font-size="12">automation/</text>
+  <text x="204" y="384" fill="#8b949e" font-size="12">   → Bots · Scripts · LLMs · Scrapers</text>
+  <text x="24" y="400" fill="#8b949e" font-size="12">drwxr-xr-x  </text>
+  <text x="116" y="400" fill="#58a6ff" font-size="12">psych/</text>
+  <text x="164" y="400" fill="#8b949e" font-size="12">        → Social Engineering · Behavior · Influence</text>
+  <text x="24" y="416" fill="#8b949e" font-size="12">-rw-r--r--  </text>
+  <text x="116" y="416" fill="#d29922" font-size="12">README.md</text>
+  <text x="196" y="416" fill="#8b949e" font-size="12">      → you are here</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="430" x2="756" y2="430" stroke="#21262d" stroke-width="1"/>
+
+  <!-- LINE 4: ping -->
+  <text x="24" y="449" fill="#3fb950" font-size="13">0xMedl</text>
+  <text x="74" y="449" fill="#8b949e" font-size="13">@</text>
+  <text x="84" y="449" fill="#d29922" font-size="13">kali</text>
+  <text x="110" y="449" fill="#8b949e" font-size="13">:</text>
+  <text x="117" y="449" fill="#58a6ff" font-size="13">~</text>
+  <text x="129" y="449" fill="#8b949e" font-size="13">$</text>
+  <text x="141" y="449" fill="#e6edf3" font-size="13">ping 0xMedl</text>
+
+  <text x="24" y="469" fill="#3fb950" font-size="12">  PING 0xMedl — ttl=64 time=1ms — always building, always breaking</text>
+
+  <!-- Divider -->
+  <line x1="24" y1="483" x2="756" y2="483" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Final prompt with cursor -->
+  <text x="24" y="505" fill="#3fb950" font-size="13">0xMedl</text>
+  <text x="74" y="505" fill="#8b949e" font-size="13">@</text>
+  <text x="84" y="505" fill="#d29922" font-size="13">kali</text>
+  <text x="110" y="505" fill="#8b949e" font-size="13">:</text>
+  <text x="117" y="505" fill="#58a6ff" font-size="13">~</text>
+  <text x="129" y="505" fill="#8b949e" font-size="13">$</text>
+  <rect x="143" y="492" width="8" height="15" fill="#e6edf3">
+    <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+
+</svg>
